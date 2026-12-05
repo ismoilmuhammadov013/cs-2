@@ -1,0 +1,6 @@
+{
+  "name": "Qalqon Strike",
+  "description": "5v5 taktik 3D otishma va bomba zararsizlantirish o'yini (O'zbek tilida)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
